@@ -1,5 +1,5 @@
 cd tools
-rm -rf annatto
+[ -d annatto ] && rm -rf annatto
 git clone https://github.com/korpling/annatto.git
 cd annatto
 cargo build --release
